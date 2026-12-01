@@ -22,7 +22,7 @@
 
 ## 🗺️ 学习路线
 
-- [ ] 01. HTML、CSS基础
+- [ ] 01. HTML、CSS基础 | [HTML-CSS-Learning](https://github.com/KeatsChen/html-css-learning)
 - [ ] 02. JavaScript基础 | 阶段成果：交互组件合集
 - [ ] 03. React与TypeScript | 阶段成果：React组件实践
 - [ ] 04. Design System基础与Design Tokens | 阶段成果：Design Tokens 规范文档
