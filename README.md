@@ -42,29 +42,23 @@
 
 ## 🧩 重点项目（Featured Projects）
 
-### 01. 微交互动效实验合集
+### 01. 微交互、创意编程动效实验合集
 
-一个真实产品交互功能合集，包括数据表格、复杂表单、搜索、拖拽、文件上传和命令菜单等。
+一个具有视觉表现力的交互动效合集。
 
 **Repository：** `product-interaction-lab`
 
-### 02. 创意编程与动效作品集
-
-通过 CSS Animation、JavaScript、GSAP 和 Rive 实现具有视觉表现力的交互动效。
-
-**Repository：** `creative-coding-lab`
-
-### 03. 轻量级设计系统
+### 02. 轻量级设计系统
 
 构建一套轻量级设计系统，包括 Design Tokens、组件规范、主题系统和基础交互状态，实践从设计规范到代码实现的完整流程。
 
 **Repository：** `mini-design-system`
 
-### 04. Reading App
+### 03. 项目开发实践
 
-一个具有文章阅读、文本选择、高亮、笔记、收藏和数据持久化功能的 Web 应用。
+项目类型待定待定
 
-**Repository：** `reading-app`
+**Repository：** `web or app`
 
 ---
 
@@ -80,7 +74,6 @@
 design-engineer-study-plan/
 ├── README.md
 ├── learning-notes/
-├── frontend/
 ├── react/
 ├── design-system/
 ├── micro-interactions/
@@ -90,8 +83,7 @@ design-engineer-study-plan/
 较大型的长期项目使用独立仓库：
 
 - `product-interaction-lab`
-- `creative-coding-lab`
-- `reading-app`
+- `web or app`
 
 ---
 
