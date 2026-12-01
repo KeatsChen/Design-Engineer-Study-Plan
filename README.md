@@ -22,25 +22,20 @@
 
 ## 🗺️ 学习路线
 
-| 阶段 | 学习方向 | 阶段成果 |
-|---|---|---|
-| 01 | HTML、CSS 与响应式开发 | 响应式网站 |
-| 02 | JavaScript 基础与交互逻辑 | 交互组件合集 |
-| 03 | React 与 TypeScript | React 组件实践 |
-| 04 | Design System 基础与 Design Tokens | Design Tokens 规范文档 |
-| 05 | Design System 架构、规范制定与实践 | 轻量级设计系统 |
-| 06 | 微交互原理与 CSS 动效 | 微交互动效实验合集 |
-| 07 | 创意编程与进阶交互工程 | 创意编程与动效作品集 |
-| 08 | Design System × Motion 整合与作品展示 | 交互网站与作品集 |
-
+- [ ] 01. HTML、CSS基础
+- [ ] 02. JavaScript基础 | 阶段成果：交互组件合集
+- [ ] 03. React与TypeScript | 阶段成果：React组件实践
+- [ ] 04. Design System基础与Design Tokens | 阶段成果：Design Tokens 规范文档
+- [ ] 05. 创意编程与CSS动效 | 阶段成果：微交互、创意编程动效实验合集
+- [ ] 06. Design System × Motion 整合与作品展示 | 阶段成果：交互网站与作品集
 ---
 
 ## 🛠️ 技术栈（Tech Stack）
 
 - React
+- JavaScript
 - TypeScript
 - Vite
-- JavaScript
 - GSAP / Three.js
 
 ---
