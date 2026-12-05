@@ -22,8 +22,8 @@
 
 ## 🗺️ 学习路线
 
-- [ ] 01. HTML、CSS基础 | [HTML-CSS-Learning](https://github.com/KeatsChen/html-css-learning)
-- [ ] 02. JavaScript基础 | 阶段成果：交互组件合集
+- [ ] 01. HTML基础；CSS样式基础、选择器、盒子模型 | [HTML-CSS-Learning](https://github.com/KeatsChen/html-css-learning)
+- [ ] 02. CSS+JavaScript动效部分 | 阶段成果：交互组件合集
 - [ ] 03. React与TypeScript | 阶段成果：React组件实践
 - [ ] 04. Design System基础与Design Tokens | 阶段成果：Design Tokens 规范文档
 - [ ] 05. 创意编程与CSS动效 | 阶段成果：微交互、创意编程动效实验合集
