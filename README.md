@@ -14,8 +14,8 @@
 
 ## 🎯 学习目标
 
-- **设计系统工程化（Design System Engineering）**：掌握 Design Tokens 与 Design System 的设计、构建及工程化实现，将设计规范转化为可复用的代码组件。
 - **创意编程与交互实现（Creative Coding & Interaction）**：学习使用代码实现具有创意和视觉表现力的交互动效，并将其应用于真实网站。
+- **设计系统工程化（Design System Engineering）**：掌握 Design Tokens 与 Design System 的设计、构建及工程化实现，将设计规范转化为可复用的代码组件。
 - **前端工程实践（Frontend Engineering）**：理解前端应用的整体架构与开发流程，能够将设计系统与交互动效整合到实际 Web 产品中。
 
 ---
