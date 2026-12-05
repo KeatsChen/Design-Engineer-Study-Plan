@@ -36,6 +36,7 @@
 - JavaScript
 - TypeScript
 - Vite
+- Canvas（粒子系统、数学函数、Creative Coding）
 - GSAP / Three.js
 
 ---
